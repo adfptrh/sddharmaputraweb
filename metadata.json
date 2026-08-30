@@ -1,0 +1,6 @@
+{
+  "name": "SD Dharma Putra Tangerang",
+  "description": "Website Resmi Profil dan Pendaftaran Peserta Didik Baru (PPDB) SD Dharma Putra Kota Tangerang. Sekolah Swasta Berakreditasi A dan Sekolah Adiwiyata.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
